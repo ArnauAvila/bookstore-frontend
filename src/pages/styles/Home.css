@@ -1,0 +1,60 @@
+/* src/pages/styles/Home.css */
+
+.home {
+  max-width: 1400px;
+  margin: 0rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #4d617a;
+}
+
+.home__cart {
+  position: fixed;
+  top: 0.5rem;
+  right: 1rem;
+  background-color: #f5f5f5;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+
+.home__title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  text-align: center;
+}
+
+.home__search-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.home__search-input {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #3a25b0;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+.home__search-input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.home__books {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.home__no-books {
+  font-size: 1.2rem;
+  color: #777;
+}
+

@@ -1,0 +1,90 @@
+/* src/components/styles/Header.css */
+
+.header {
+  background-color: #131921;
+  color: white;
+  padding: 0.75rem 1.5rem;
+}
+
+.header__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.header__logo {
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.header__logo-main {
+  color: #ffffff;
+  line-height: 1;
+}
+
+.header__logo-sub {
+  color: #3a88fd;
+  line-height: 1.2;
+}
+
+/* Navegación */
+.header__nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.header__nav-item {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.header__nav-item:hover {
+  color: #ff9900;
+}
+
+/* Acciones */
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.header__action {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: white;
+  text-decoration: none;
+}
+
+.header__action-top {
+  font-size: 0.75rem;
+  color: #ccc;
+  line-height: 1;
+}
+
+.header__action-bottom {
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.header__cart {
+  border: 1px solid transparent;
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+}
+
+.header__cart:hover {
+  border-color: #ff9900;
+}

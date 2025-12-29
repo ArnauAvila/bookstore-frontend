@@ -1,0 +1,33 @@
+/* Block */
+.book-card {
+  border: 1px solid #e8e8e8;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+  background-color: #ffffff;
+  border-radius: 30px;
+}
+
+.book-card:hover {
+  transform: scale(1.07);
+  border: 2px solid #b38bff; 
+  box-shadow: 0 8px 24px rgba(179, 139, 255, 0.25);
+  font-weight: bold;
+}
+
+/* Elements */
+.book-card__title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.book-card__author {
+  font-size: 1rem;
+  color: #555;
+}
+
+.book-card__price {
+  font-size: 1rem;
+  color: #38b100;
+}

@@ -1,0 +1,52 @@
+.book-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fefefe;
+}
+
+.book-detail__image {
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+.book-detail__title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.book-detail__author {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.book-detail__price {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #38b100;
+  margin-bottom: 1rem;
+}
+
+.book-detail__button {
+  padding: 0.5rem 1.2rem;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.book-detail__button:hover {
+  background-color: #005fa3;
+}
